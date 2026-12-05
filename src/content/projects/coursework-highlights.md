@@ -41,6 +41,6 @@ Python tools for conceptual sizing and performance on two routes, **Denver–Hun
 ## Current coursework (Fall 2026)
 
 - Mission Design capstone (Radiation Test Bed integrated product team)
-- Systems & Controls
+- Analysis of Engineering Systems
 - Graduate-level **Rocket Propulsion**
 - Graduate-level **Aircraft Stability & Control**
