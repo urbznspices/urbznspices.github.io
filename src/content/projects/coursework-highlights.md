@@ -18,8 +18,6 @@ summary:
 metrics:
   - { value: "4-leg", label: "Earth→Jupiter trajectory with flybys" }
   - { value: "2", label: "porkchop searches (Mars, Jupiter)" }
-links:
-  - { label: "Aircraft sizing code on GitHub", href: "https://github.com/urbznspices/Aero" }
 gallery:
   - { src: "/images/porkchop-mars.webp", alt: "Earth to Mars porkchop plot of departure and arrival dates with C3 contours.", caption: "Earth→Mars porkchop plot: launch-energy contours across departure and arrival dates." }
   - { src: "/images/aero-roc.webp", alt: "Rate of climb versus altitude plot.", caption: "Aircraft performance: rate of climb versus altitude." }
@@ -38,7 +36,7 @@ These are selected analysis projects from UAH aerospace coursework that compleme
 
 ### Aircraft sizing and performance (MAE 200 / 211)
 
-Python tools for conceptual sizing and performance on two routes, **Denver–Huntsville** and **Honolulu–Boston**: a standard atmosphere model, thrust and drag curves, rate of climb, and acceleration. [Code on GitHub →](https://github.com/urbznspices/Aero)
+Python tools for conceptual sizing and performance on two routes, **Denver–Huntsville** and **Honolulu–Boston**: a standard atmosphere model, thrust and drag curves, rate of climb, and acceleration.
 
 ## Current coursework (Fall 2026)
 

@@ -5,7 +5,7 @@ role: "Lead Systems Engineer & Communications Lead"
 org: "UAH IDEAS Lab · i³ Lab"
 category: "Spacecraft systems · RF communications"
 dates: "Feb 2026 – Present"
-status: "Phase A · MDR/SRR"
+status: "Phase A · Preparing for SRR"
 teamSize: "8 subsystem teams"
 order: 1
 featured: true
@@ -68,14 +68,14 @@ The consequences:
 
 ### Interfaces and documentation
 
-- **Universal Payload ICD.** Defines the envelope, mass, power and data interfaces any future payload must meet: roughly a 6.5U bay, ≤ 8.5 kg, ≤ 42 W orbit-average power, and CAN/CSP and SpaceWire data interfaces.
+- **Universal Payload ICD.** Defines the mechanical, power and data interfaces any future payload must meet.
 - **Phase A document set.** A controlled set comprising the SEMP, communications plan, regulatory baseline, Class D risk register and configuration management plan. Automated checks keep requirements traceability consistent across documents.
 
 ## Results
 
 - A baselined LEO downlink architecture with quantified margin, and a clear rationale for rejecting the higher-rate option.
 - An early, documented resolution of a frequency-allocation issue that would otherwise have surfaced much later in the design.
-- A payload interface standard and controlled document baseline supporting the program's Phase A MDR/SRR gate review.
+- A payload interface standard and controlled document baseline supporting the program's preparation for its official SRR.
 
 ## Lessons learned
 

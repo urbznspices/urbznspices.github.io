@@ -21,8 +21,8 @@ export const experience: Role[] = [
     location: 'Huntsville, AL',
     summary: 'NASA Class D technology-demonstration CubeSat, currently in Phase A.',
     bullets: [
-      'Coordinate interfaces, requirements decomposition and verification-matrix closure across 8 subsystem teams, preparing for the Phase A MDR/SRR gate review.',
-      'Own the end-to-end communications architecture. My link analysis closed a 50 Mbps X-band LEO downlink at +4.04 dB margin and kept a marginal 100 Mbps option (+2.03 dB) from being baselined.',
+      'Coordinate interfaces, requirements decomposition and verification planning across 8 subsystem teams, preparing for the official SRR.',
+      'Own the end-to-end communications architecture. My link analysis showed a 50 Mbps X-band LEO downlink closes at +4.04 dB margin and kept a marginal 100 Mbps option (+2.03 dB) from being baselined.',
       'Found a frequency-allocation constraint that led the cislunar architecture to be re-planned around S-band, with FCC Part 5 Experimental licensing as the primary regulatory path.',
       'Authored the Universal Payload ICD (mechanical envelope, mass, power and data interfaces) and set up the controlled Phase A document set.',
     ],
@@ -32,7 +32,7 @@ export const experience: Role[] = [
     org: 'UAH IDEAS Lab',
     unit: 'INTREPID · NASA-funded lunar CubeSat program',
     title: 'Research Assistant: Curriculum, Hardware & Test',
-    dates: 'May 2026 – Present',
+    dates: 'Apr 2026 – Present',
     location: 'Huntsville, AL',
     summary: '17-week program in which high-school teams design, build and test a lunar CubeSat payload.',
     bullets: [
@@ -82,7 +82,7 @@ export const experience: Role[] = [
 export const skills: { area: string; items: string[] }[] = [
   {
     area: 'Systems Engineering',
-    items: ['NASA SE lifecycle (SP-2016-6105)', 'Requirements & VCRM', 'Interface control documents', 'Trade studies', 'Risk management (5×5)', 'Configuration management', 'Design reviews (PDR/CDR/MDR/SRR)'],
+    items: ['NASA SE lifecycle (SP-2016-6105)', 'Requirements & VCRM', 'Interface control documents', 'Trade studies', 'Risk management (5×5)', 'Configuration management', 'Design reviews'],
   },
   {
     area: 'RF & Communications',
@@ -90,7 +90,7 @@ export const skills: { area: string; items: string[] }[] = [
   },
   {
     area: 'Hardware & Test',
-    items: ['PCB design (KiCad, 5+ boards)', 'Embedded sensors (IMU, baro, load cell)', 'Test planning & data reduction', 'Instrumentation & DAQ', 'Soldering (THT/SMD)', 'Autodesk Inventor, Onshape'],
+    items: ['PCB design (KiCad)', 'Embedded sensors (IMU, baro, load cell)', 'Test planning & data reduction', 'Instrumentation & DAQ', 'Soldering (THT/SMD)', 'Autodesk Inventor, Onshape'],
   },
   {
     area: 'Software & Analysis',
@@ -103,7 +103,7 @@ export const education = {
   degree: 'B.S. Aerospace Engineering',
   dates: 'Aug 2023 – May 2027 (expected)',
   gpa: '3.85 / 4.00',
-  honors: ["President's List (Fall 2023, Spring 2024)", "Dean's List (Fall 2024 – Fall 2025)", 'UAH Merit Scholarship'],
+  honors: ["JUMP accelerated bachelor's-to-master's program", "President's List (Fall 2023, Spring 2024)", "Dean's List (Fall 2024 – Fall 2025)", 'UAH Merit Scholarship'],
   coursework: [
     'Mission Design (capstone)',
     'Introduction to Astrodynamics',
