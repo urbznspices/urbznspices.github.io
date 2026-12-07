@@ -89,4 +89,4 @@ We documented each failure with a root cause and corrective action:
 
 - **The schedule is a design constraint.** Graded reviews forced decisions early, which was uncomfortable but kept two subteams from diverging.
 - **Test the system, not just the parts.** Each subsystem passed its own tests. Both in-flight anomalies appeared only when the mechanical shock of deployment met the electronics. That is the main reason I now push for integrated testing as early as possible.
-- **Make interfaces boring.** The most effective thing I did as lead was define clear interfaces between subteams, a lesson that led directly to the systems engineering work I do now.
+- **Make interfaces boring.** The most effective thing I did as lead was define clear interfaces between subteams, a lesson I carried into my work on ChargerSat-2.

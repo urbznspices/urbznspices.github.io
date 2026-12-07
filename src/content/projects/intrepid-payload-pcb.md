@@ -28,7 +28,7 @@ gallery:
 
 ## Overview
 
-INTREPID is a 17-week, NASA-funded program run by the UAH IDEAS Lab. High-school teams design, build, code and test a lunar CubeSat payload. Every team integrates the same core functions:
+INTREPID is a NASA-funded program run by the UAH IDEAS Lab; its Fall 2026 pilot ran for 17 weeks. High-school teams design, build, code and test a lunar CubeSat payload. Every team integrates the same core functions:
 
 - An **IMU** for deployment dynamics.
 - A **thermistor** for thermal data.
