@@ -61,7 +61,7 @@ export const experience: Role[] = [
     org: 'UAH College of Engineering',
     unit: 'EGR 101 · Introduction to Computing for Engineers',
     title: 'Teaching Assistant',
-    dates: 'Aug 2025 – May 2026',
+    dates: 'Aug 2025 – Apr 2026',
     location: 'Huntsville, AL',
     bullets: [
       'Supported about 20 students per section in lectures and office hours, debugging Python and MATLAB and coaching problem decomposition.',
