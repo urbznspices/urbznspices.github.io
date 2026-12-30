@@ -102,7 +102,8 @@ export const education = {
   school: 'The University of Alabama in Huntsville',
   degree: 'B.S. Aerospace Engineering',
   dates: 'Aug 2023 – May 2027 (expected)',
-  gpa: '3.85 / 4.00',
+  gpa: '3.84 / 4.00',
+  gradGpa: '4.00',
   honors: ["JUMP accelerated bachelor's-to-master's program", "President's List (Fall 2023, Spring 2024, Spring 2026)", "Dean's List (Fall 2024 – Fall 2025)", 'UAH Merit Scholarship'],
   coursework: [
     'Mission Design (capstone)',
